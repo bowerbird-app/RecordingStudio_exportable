@@ -28,7 +28,7 @@ class DependencyPinsTest < Minitest::Test
       'gem "recording_studio_metrics", "~> 0.10", github: "bowerbird-app/RecordingStudio_metrics", tag: "v0.10.0"' => [dummy],
       %(gem "recording_studio_trashable", "~> 1.3",\n    github: "bowerbird-app/RecordingStudio_trashable",\n    tag: "v1.3.0") => [root],
       'gem "recording_studio_trashable", "~> 1.3", github: "bowerbird-app/RecordingStudio_trashable", tag: "v1.3.0"' => [dummy],
-      'gem "recording_studio_api", "~> 1.20", github: "bowerbird-app/RecordingStudio_api", tag: "v1.20.0"' => [root, dummy],
+      'gem "recording_studio_api", "~> 1.31", github: "bowerbird-app/RecordingStudio_api", tag: "v1.31.0"' => [root, dummy],
       'gem "recording_studio_icons", "~> 0.5", github: "bowerbird-app/RecordingStudio_icons", tag: "v0.5.0"' => [root, dummy],
       'gem "recording_studio_logs", "~> 0.9", github: "bowerbird-app/RecordingStudio_logs", tag: "v0.9.0"' => [root, dummy],
       'gem "recording_studio_moveable", "~> 6.1", github: "bowerbird-app/RecordingStudio_moveable", tag: "v6.1.0"' => [root, dummy],

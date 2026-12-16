@@ -47,6 +47,14 @@ class ExportableApiTest < ActionDispatch::IntegrationTest
     assert_response :not_found, response.body
   end
 
+  test "the public API is bound to Document and title is a typed output" do
+    assert_equal "Document", RecordingStudioApi.configuration.root_type
+
+    schema = RecordingStudioApi::Services::DocumentationCatalog.recording_schema("Document")
+
+    assert_equal "string", schema.dig(:properties, :title, :type)
+  end
+
   test "export_keys lists keys" do
     body = call(:get, "/documents/#{@document.id}/actions/export_keys", @view_token)
 
