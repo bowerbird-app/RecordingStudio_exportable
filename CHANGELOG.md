@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Development and dummy git pins move to Recording Studio API `v1.31.0` (`~> 1.31`). Other pins stay put.
+- The dummy API config names `Document` as `root_type`, types the Document `title` output as a string, and no longer sets `api_management_authorization_required`.
+
+### Upgrade notes
+- This gem still does not depend on `recording_studio_api`. `:export` and `:export_keys` keep `openapi:` on the capability actions. Do not put `openapi:` on an output field. `details_schema` stays the create and update input schema.
+- Hosts on API 1.26 or later set `config.root_type` and delete `api_management_authorization_required`. API 1.31 raises in the test environment when an output field has no type.
+
 ## [0.8.0] - 2026-11-19
 
 ### Changed

@@ -293,7 +293,7 @@ See the [FlatPack README](https://github.com/bowerbird-app/flatpack) for full do
 | RecordingStudio Root Switchable | v0.17.0 (`~> 0.17` in `test/dummy/Gemfile`) |
 | RecordingStudio Metrics | v0.10.0 (`~> 0.10` in `Gemfile` and `test/dummy/Gemfile`) |
 | RecordingStudio Cache | v0.8.0 (`~> 0.8` in `test/dummy/Gemfile`) |
-| RecordingStudio API | v1.20.0 (`~> 1.20` in `Gemfile` and `test/dummy/Gemfile`) |
+| RecordingStudio API | v1.31.0 (`~> 1.31` in `Gemfile` and `test/dummy/Gemfile`) |
 | RecordingStudio Admin | v2.19.1 (`~> 2.19` in `test/dummy/Gemfile`) |
 | RecordingStudio Icons | v0.5.0 (`~> 0.5` in `Gemfile` and `test/dummy/Gemfile`) |
 | RecordingStudio Logs | v0.9.0 (`~> 0.9` in `Gemfile` and `test/dummy/Gemfile`) |
