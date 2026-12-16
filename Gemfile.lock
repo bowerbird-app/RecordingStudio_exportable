@@ -99,7 +99,7 @@ GIT
 PATH
   remote: .
   specs:
-    recording_studio_exportable (0.8.0)
+    recording_studio_exportable (0.8.1)
       csv (< 4)
       flat_pack (>= 0.1.315, < 1.0)
       rails (~> 8.1.0)
@@ -483,7 +483,7 @@ CHECKSUMS
   recording_studio (7.8.0)
   recording_studio_accessible (0.58.0)
   recording_studio_api (1.31.0)
-  recording_studio_exportable (0.8.0)
+  recording_studio_exportable (0.8.1)
   recording_studio_icons (0.5.0)
   recording_studio_logs (0.9.0)
   recording_studio_metrics (0.10.0)

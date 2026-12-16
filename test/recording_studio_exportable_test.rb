@@ -4,7 +4,7 @@ require "test_helper"
 
 class RecordingStudioExportableTest < Minitest::Test
   def test_version_exists
-    assert_equal "0.8.0", ::RecordingStudioExportable::VERSION
+    assert_equal "0.8.1", ::RecordingStudioExportable::VERSION
   end
 
   def test_engine_exists
